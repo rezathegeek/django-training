@@ -79,7 +79,7 @@ Django/
 
 ```bash
 git clone https://github.com/rezathegeek/django-training.git
-cd django-ecommerce
+cd django-training
 ```
 
 ### 2. Create a virtual environment
