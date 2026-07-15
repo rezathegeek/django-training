@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Django
+*.sqlite3
+db.sqlite3
+local_settings.py
+media/
+
+# Environment Variables
+.env
+
+# Static files (collected)
+staticfiles/
+static_root/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Migrations (optional — many teams commit these, we keep them)
+# */migrations/*.py
+# !*/migrations/__init__.py
