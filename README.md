@@ -78,7 +78,7 @@ Django/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/django-ecommerce.git
+git clone https://github.com/rezathegeek/django-training.git
 cd django-ecommerce
 ```
 
